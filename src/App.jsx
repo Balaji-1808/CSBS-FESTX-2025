@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
+import CompassLoader from "./components/ui/CompassLoader.jsx";
 import Home from "./pages/Home";
 import EventsPage from "./pages/Events";
 import ContactUs from "./pages/ContactUs";
@@ -148,6 +149,7 @@ export default function App() {
 
   return (
     <>
+      <CompassLoader duration={4000} />
       <div
         className="custom-cursor"
         style={{
